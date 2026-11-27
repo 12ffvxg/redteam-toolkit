@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_scanner"
+        android:icon="@drawable/ic_scanner"
+        android:title="@string/nav_scanner" />
+    <item
+        android:id="@+id/nav_exploit"
+        android:icon="@drawable/ic_exploit"
+        android:title="@string/nav_exploit" />
+    <item
+        android:id="@+id/nav_implant"
+        android:icon="@drawable/ic_implant"
+        android:title="@string/nav_implant" />
+    <item
+        android:id="@+id/nav_postexploit"
+        android:icon="@drawable/ic_postexploit"
+        android:title="@string/nav_postexploit" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/nav_settings" />
+</menu>

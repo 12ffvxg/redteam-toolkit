@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_scanner">
+
+    <fragment
+        android:id="@+id/nav_scanner"
+        android:name="com.ollie.redteam.ui.scanner.ScannerFragment"
+        android:label="@string/nav_scanner"
+        tools:layout="@layout/fragment_scanner" />
+
+    <fragment
+        android:id="@+id/nav_exploit"
+        android:name="com.ollie.redteam.ui.exploit.ExploitFragment"
+        android:label="@string/nav_exploit"
+        tools:layout="@layout/fragment_exploit" />
+
+    <fragment
+        android:id="@+id/nav_implant"
+        android:name="com.ollie.redteam.ui.implant.ImplantFragment"
+        android:label="@string/nav_implant"
+        tools:layout="@layout/fragment_implant" />
+
+    <fragment
+        android:id="@+id/nav_postexploit"
+        android:name="com.ollie.redteam.ui.postexploit.PostExploitFragment"
+        android:label="@string/nav_postexploit"
+        tools:layout="@layout/fragment_postexploit" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.ollie.redteam.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        BUILD_TYPE: ${BUILD_TYPE:-debug}
+    volumes:
+      - ./output:/app/app/build/outputs
+    environment:
+      - ANDROID_HOME=/opt/android-sdk
+      - ANDROID_NDK_HOME=/opt/android-sdk/ndk/25.2.9519653
+    # For release builds, pass keystore via secrets
+    # secrets:
+    #   - keystore
+    #   - keystore_password
+    #   - key_alias
+    #   - key_password
+
+# secrets:
+#   keystore:
+#     file: ./keystore/release.jks
+#   keystore_password:
+#     environment: KEYSTORE_PASSWORD
+#   key_alias:
+#     environment: KEY_ALIAS
+#   key_password:
+#     environment: KEY_PASSWORD

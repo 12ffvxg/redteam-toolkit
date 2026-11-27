@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="database" path="postexploit.db" />
+    <exclude domain="sharedpref" path="implant_config" />
+    <exclude domain="file" path="secure_*.enc" />
+    <exclude domain="file" path="loot_export_*.enc" />
+    <exclude domain="file" path="loot_import.enc" />
+</full-backup-content>

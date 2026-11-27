@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">RedTeam Toolkit</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_exploit">Exploit</string>
+    <string name="nav_implant">Implant</string>
+    <string name="nav_postexploit">Post-Exploit</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="action_about">About</string>
+    <string name="action_kill_switch">Kill Switch</string>
+
+    <string name="target_cidr">Target CIDR</string>
+    <string name="port_preset">Port Preset</string>
+    <string name="start_scan">Start Scan</string>
+    <string name="stop_scan">Stop Scan</string>
+    <string name="syn_scan">SYN Scan (requires root)</string>
+    <string name="udp_scan">UDP Scan</string>
+    <string name="service_detect">Service Detection</string>
+    <string name="os_fingerprint">OS Fingerprint</string>
+    <string name="banner_grab">Banner Grab</string>
+
+    <string name="target_ip">Target IP</string>
+    <string name="target_port">Target Port</string>
+    <string name="service">Service</string>
+    <string name="version">Version</string>
+    <string name="exploit_type">Exploit Type</string>
+    <string name="run_exploit">Run Exploit</string>
+    <string name="stop_exploit">Stop Exploit</string>
+
+    <string name="c2_configuration">C2 Configuration</string>
+    <string name="server_url">Server URL</string>
+    <string name="server_port">Server Port</string>
+    <string name="use_tls">Use TLS</string>
+    <string name="callback_interval">Callback Interval (ms)</string>
+    <string name="jitter_percent">Jitter %</string>
+    <string name="kill_date">Kill Date (Unix ms)</string>
+    <string name="start_implant">Start Implant</string>
+    <string name="stop_implant">Stop Implant</string>
+    <string name="self_destruct">Self Destruct</string>
+    <string name="implant_status">Implant Status</string>
+    <string name="connected">Connected</string>
+    <string name="last_callback">Last Callback</string>
+    <string name="next_callback">Next Callback</string>
+    <string name="tasks_pending">Tasks Pending</string>
+    <string name="tasks_completed">Tasks Completed</string>
+    <string name="errors">Errors</string>
+
+    <string name="collect_credentials">Collect Credentials</string>
+    <string name="collect_network">Collect Network</string>
+    <string name="collect_processes">Collect Processes</string>
+    <string name="filter_category">Filter Category</string>
+    <string name="loot_items">Loot Items</string>
+    <string name="credentials">Credentials</string>
+    <string name="export_loot">Export Loot</string>
+    <string name="import_loot">Import Loot</string>
+    <string name="clear_old">Clear Old</string>
+
+    <string name="app_info">App Info</string>
+    <string name="crypto_tools">Crypto Tools</string>
+    <string name="generate_keypair">Generate Keypair</string>
+    <string name="test_crypto">Test Crypto</string>
+    <string name="public_key">Public Key</string>
+    <string name="private_key">Private Key</string>
+    <string name="danger_zone">Danger Zone</string>
+    <string name="clear_secure_storage">Clear Secure Storage</string>
+    <string name="wipe_all_data">Wipe All Data</string>
+</resources>
